@@ -10,7 +10,8 @@ load_dotenv()
 
 llm = ChatGroq(model="openai/gpt-oss-20b", temperature=0.5)
 
-documents = load_documents(r"C:\Users\Asus\OneDrive\Desktop\AI-Engineer\knowledge_vault\data\module_5_notes.pdf")
+# documents = load_documents(r"C:\Users\Asus\OneDrive\Desktop\AI-Engineer\knowledge_vault\data\module_5_notes.pdf")
+documents = load_documents()
 
 document = text_splitter(documents=documents)
 
